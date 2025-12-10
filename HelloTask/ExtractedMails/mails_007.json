@@ -1,0 +1,62 @@
+[
+  {
+    "receivedTime": "2025-12-10T19:37:38.5647497+01:00",
+    "sender": "john.doe71@example.com",
+    "subject": "Sujet 7-1 \u2014 Exemple de r\u00E9union",
+    "body": " Hello all!\r\n We\u0027re sending message 1 from file 7.\r\n Please note the indentation and blank lines are preserved.\r\n\r\n Sorry. Bye.\r\n John 7-1"
+  },
+  {
+    "receivedTime": "2025-12-10T19:30:38.5647571+01:00",
+    "sender": "john.doe72@example.com",
+    "subject": "Sujet 7-2 \u2014 Exemple de r\u00E9union",
+    "body": " Hello all!\r\n We\u0027re sending message 2 from file 7.\r\n Please note the indentation and blank lines are preserved.\r\n\r\n Sorry. Bye.\r\n John 7-2"
+  },
+  {
+    "receivedTime": "2025-12-10T19:23:38.5647634+01:00",
+    "sender": "john.doe73@example.com",
+    "subject": "Sujet 7-3 \u2014 Exemple de r\u00E9union",
+    "body": " Hello all!\r\n We\u0027re sending message 3 from file 7.\r\n Please note the indentation and blank lines are preserved.\r\n\r\n Sorry. Bye.\r\n John 7-3"
+  },
+  {
+    "receivedTime": "2025-12-10T19:16:38.5647639+01:00",
+    "sender": "john.doe74@example.com",
+    "subject": "Sujet 7-4 \u2014 Exemple de r\u00E9union",
+    "body": " Hello all!\r\n We\u0027re sending message 4 from file 7.\r\n Please note the indentation and blank lines are preserved.\r\n\r\n Sorry. Bye.\r\n John 7-4"
+  },
+  {
+    "receivedTime": "2025-12-10T19:09:38.5647644+01:00",
+    "sender": "john.doe75@example.com",
+    "subject": "Sujet 7-5 \u2014 Exemple de r\u00E9union",
+    "body": " Hello all!\r\n We\u0027re sending message 5 from file 7.\r\n Please note the indentation and blank lines are preserved.\r\n\r\n Sorry. Bye.\r\n John 7-5"
+  },
+  {
+    "receivedTime": "2025-12-10T19:02:38.5647647+01:00",
+    "sender": "john.doe76@example.com",
+    "subject": "Sujet 7-6 \u2014 Exemple de r\u00E9union",
+    "body": " Hello all!\r\n We\u0027re sending message 6 from file 7.\r\n Please note the indentation and blank lines are preserved.\r\n\r\n Sorry. Bye.\r\n John 7-6"
+  },
+  {
+    "receivedTime": "2025-12-10T18:55:38.5647651+01:00",
+    "sender": "john.doe77@example.com",
+    "subject": "Sujet 7-7 \u2014 Exemple de r\u00E9union",
+    "body": " Hello all!\r\n We\u0027re sending message 7 from file 7.\r\n Please note the indentation and blank lines are preserved.\r\n\r\n Sorry. Bye.\r\n John 7-7"
+  },
+  {
+    "receivedTime": "2025-12-10T18:48:38.5647654+01:00",
+    "sender": "john.doe78@example.com",
+    "subject": "Sujet 7-8 \u2014 Exemple de r\u00E9union",
+    "body": " Hello all!\r\n We\u0027re sending message 8 from file 7.\r\n Please note the indentation and blank lines are preserved.\r\n\r\n Sorry. Bye.\r\n John 7-8"
+  },
+  {
+    "receivedTime": "2025-12-10T18:41:38.5647658+01:00",
+    "sender": "john.doe79@example.com",
+    "subject": "Sujet 7-9 \u2014 Exemple de r\u00E9union",
+    "body": " Hello all!\r\n We\u0027re sending message 9 from file 7.\r\n Please note the indentation and blank lines are preserved.\r\n\r\n Sorry. Bye.\r\n John 7-9"
+  },
+  {
+    "receivedTime": "2025-12-10T18:34:38.5647661+01:00",
+    "sender": "john.doe710@example.com",
+    "subject": "Sujet 7-10 \u2014 Exemple de r\u00E9union",
+    "body": " Hello all!\r\n We\u0027re sending message 10 from file 7.\r\n Please note the indentation and blank lines are preserved.\r\n\r\n Sorry. Bye.\r\n John 7-10"
+  }
+]
